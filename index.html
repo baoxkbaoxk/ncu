@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="国潮出海协同平台 - 非遗文化·数字出海·全球协同">
+    <title>国潮出海协同平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-b from-gray-900 via-blue-900 to-gray-900 text-white overflow-x-hidden">
+    
+    <!-- 头部导航 -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-white/10 border-b border-white/10">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-globe text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+                        国潮出海协同平台
+                    </span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link">首页</a>
+                    <a href="#translation" class="nav-link">翻译中心</a>
+                    <a href="#ecommerce" class="nav-link">跨境电商</a>
+                    <a href="#team" class="nav-link">学生团队</a>
+                    <a href="#about" class="nav-link">关于我们</a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-white text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- 移动端菜单 -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#home" class="block py-2 px-4 rounded-lg hover:bg-white/10">首页</a>
+                <a href="#translation" class="block py-2 px-4 rounded-lg hover:bg-white/10">翻译中心</a>
+                <a href="#ecommerce" class="block py-2 px-4 rounded-lg hover:bg-white/10">跨境电商</a>
+                <a href="#team" class="block py-2 px-4 rounded-lg hover:bg-white/10">学生团队</a>
+                <a href="#about" class="block py-2 px-4 rounded-lg hover:bg-white/10">关于我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主横幅区域 -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-4">
+        <div class="container mx-auto text-center">
+            <h1 class="text-6xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-blue-400 via-purple-500 to-red-500 bg-clip-text text-transparent">
+                国潮出海协同平台
+            </h1>
+            <p class="text-2xl md:text-3xl text-gray-300 mb-8">
+                非遗文化·数字出海·全球协同
+            </p>
+            <div class="flex gap-4 justify-center flex-wrap">
+                <button class="cta-button px-8 py-4 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 transition-all transform hover:scale-105">
+                    立即体验
+                </button>
+                <button class="cta-button px-8 py-4 rounded-full bg-white/10 backdrop-blur-xl hover:bg-white/20 transition-all">
+                    了解更多
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 翻译中心 -->
+    <section id="translation" class="py-20 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-bold text-center mb-4">
+                <i class="fas fa-language text-blue-400"></i> 智能语种翻译器
+            </h2>
+            <p class="text-center text-gray-400 mb-12 text-xl">集成DeepSeek翻译模型，一键翻译，文化适配</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 英语 -->
+                <div class="translation-card group">
+                    <div class="text-6xl mb-4">🇬🇧</div>
+                    <h3 class="text-2xl font-bold mb-2">英语 (ENG)</h3>
+                    <p class="text-sm text-gray-400 mb-4">通用国际交流语言</p>
+                    <button class="translate-btn" data-lang="en">
+                        <i class="fas fa-language"></i> 进行翻译
+                    </button>
+                </div>
+                
+                <!-- 日语 -->
+                <div class="translation-card group">
+                    <div class="text-6xl mb-4">🇯🇵</div>
+                    <h3 class="text-2xl font-bold mb-2">日本語</h3>
+                    <p class="text-sm text-gray-400 mb-4">东亚文化重要语种之一</p>
+                    <button class="translate-btn" data-lang="ja">
+                        <i class="fas fa-language"></i> 进行翻译
+                    </button>
+                </div>
+                
+                <!-- 法语 -->
+                <div class="translation-card group">
+                    <div class="text-6xl mb-4">🇫🇷</div>
+                    <h3 class="text-2xl font-bold mb-2">Français</h3>
+                    <p class="text-sm text-gray-400 mb-4">浪漫与艺术的载体</p>
+                    <button class="translate-btn" data-lang="fr">
+                        <i class="fas fa-language"></i> 进行翻译
+                    </button>
+                </div>
+                
+                <!-- 俄语 -->
+                <div class="translation-card group">
+                    <div class="text-6xl mb-4">🇷🇺</div>
+                    <h3 class="text-2xl font-bold mb-2">Русский</h3>
+                    <p class="text-sm text-gray-400 mb-4">通往欧亚大陆的桥梁</p>
+                    <button class="translate-btn" data-lang="ru">
+                        <i class="fas fa-language"></i> 进行翻译
+                    </button>
+                </div>
+            </div>
+            
+            <!-- 翻译功能说明 -->
+            <div class="mt-12 grid md:grid-cols-3 gap-6">
+                <div class="glass-card text-center p-6">
+                    <i class="fas fa-bolt text-4xl text-yellow-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">一键翻译</h4>
+                    <p class="text-gray-400">快速准确的多语言转换</p>
+                </div>
+                <div class="glass-card text-center p-6">
+                    <i class="fas fa-hands-praying text-4xl text-green-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">文化适配</h4>
+                    <p class="text-gray-400">尊重本土文化语境</p>
+                </div>
+                <div class="glass-card text-center p-6">
+                    <i class="fas fa-book text-4xl text-purple-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">行业术语库</h4>
+                    <p class="text-gray-400">专业领域词汇库</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 跨境电商赋能模块 -->
+    <section id="ecommerce" class="py-20 px-4 bg-gradient-to-b from-transparent via-blue-900/30 to-transparent">
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-bold text-center mb-4">
+                <i class="fas fa-globe-asia text-red-500"></i> 跨境电商赋能
+            </h2>
+            <p class="text-center text-gray-400 mb-12 text-xl">西北陆上丝路节点布局</p>
+            
+            <!-- 西北省份节点 -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4 mb-12">
+                <div class="province-card">
+                    <h3 class="text-xl font-bold mb-2">陕西</h3>
+                    <ul class="text-sm text-gray-400 space-y-1">
+                        <li>非遗剪纸</li>
+                        <li>皮影戏</li>
+                    </ul>
+                </div>
+                <div class="province-card">
+                    <h3 class="text-xl font-bold mb-2">甘肃</h3>
+                    <ul class="text-sm text-gray-400 space-y-1">
+                        <li>敦煌文创</li>
+                        <li>刺绣</li>
+                    </ul>
+                </div>
+                <div class="province-card">
+                    <h3 class="text-xl font-bold mb-2">宁夏</h3>
+                    <ul class="text-sm text-gray-400 space-y-1">
+                        <li>枸杞特产</li>
+                        <li>回族文化</li>
+                    </ul>
+                </div>
+                <div class="province-card">
+                    <h3 class="text-xl font-bold mb-2">青海</h3>
+                    <ul class="text-sm text-gray-400 space-y-1">
+                        <li>藏文化手工艺</li>
+                    </ul>
+                </div>
+                <div class="province-card">
+                    <h3 class="text-xl font-bold mb-2">新疆</h3>
+                    <ul class="text-sm text-gray-400 space-y-1">
+                        <li>艾德莱斯绸</li>
+                        <li>民族乐器</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- SaaS解决方案 -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="solution-card">
+                    <i class="fas fa-robot text-4xl text-blue-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">智能内容生成</h4>
+                    <p class="text-gray-400">小语种内容智能生成</p>
+                </div>
+                <div class="solution-card">
+                    <i class="fas fa-share-alt text-4xl text-purple-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">社媒矩阵</h4>
+                    <p class="text-gray-400">TikTok/Instagram管理</p>
+                </div>
+                <div class="solution-card">
+                    <i class="fas fa-warehouse text-4xl text-green-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">一件代发</h4>
+                    <p class="text-gray-400">保税仓代发系统</p>
+                </div>
+                <div class="solution-card">
+                    <i class="fas fa-chart-line text-4xl text-yellow-400 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">数据分析</h4>
+                    <p class="text-gray-400">反馈循环优化</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 高校协同生态 -->
+    <section id="team" class="py-20 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-bold text-center mb-4">
+                <i class="fas fa-users text-green-400"></i> 高校协同生态
+            </h2>
+            <p class="text-center text-gray-400 mb-12 text-xl">产学研一体化协同创新</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+     <a href="http://wgyxy.ncu.edu.cn/"  target="_blank">
+              <div class="ecosystem-card">
+                    <i class="fas fa-graduation-cap text-5xl text-blue-400 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">外国语学院</h3>
+                    <p class="text-gray-400">语言本地化赋能</p>
+                </div>
+</a>
+    <a href="https://chat.deepseek.com/"  target="_blank">
+               <div class="ecosystem-card">
+                    <i class="fas fa-brain text-5xl text-purple-400 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">AI模型</h3>
+                    <p class="text-gray-400">翻译模型优化</p>
+                </div>
+</a>
+                <div class="ecosystem-card">
+                    <i class="fas fa-video text-5xl text-red-400 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">短视频专业</h3>
+                    <p class="text-gray-400">内容创作</p>
+                </div>
+                <div class="ecosystem-card">
+                    <i class="fas fa-handshake text-5xl text-yellow-400 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">学生团队</h3>
+                    <p class="text-gray-400">实战项目运营</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-20 px-4 bg-gradient-to-b from-transparent via-purple-900/20 to-transparent">
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-bold text-center mb-12">
+                <i class="fas fa-info-circle text-amber-400"></i> 关于我们
+            </h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="glass-card p-8 mb-6">
+                    <h3 class="text-3xl font-bold mb-4">平台使命</h3>
+                    <p class="text-lg text-gray-300 leading-relaxed">
+                        国潮出海协同平台致力于将中国传统文化与现代数字化技术相结合，通过智能翻译、跨境电商赋能和高校协同生态建设，推动非遗文化走出国门，实现文化价值的全球传播。
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="glass-card p-6">
+                        <h4 class="text-xl font-bold mb-3">
+                            <i class="fas fa-compass text-red-500"></i> 愿景
+                        </h4>
+                        <p class="text-gray-400">成为全球领先的国潮文化出海数字化平台</p>
+                    </div>
+                    <div class="glass-card p-6">
+                        <h4 class="text-xl font-bold mb-3">
+                            <i class="fas fa-bullseye text-blue-500"></i> 价值观
+                        </h4>
+                        <p class="text-gray-400">传承文化、创新技术、协同共赢</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="py-12 px-4 border-t border-white/10">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">联系方式</h4>
+                    <p class="text-gray-400 mb-2">
+                        <i class="fas fa-phone text-red-500"></i> 18060697686
+                    </p>
+                    <p class="text-gray-400">
+                        <i class="fas fa-map-marker-alt text-red-500"></i> 南昌大学
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">快速链接</h4>
+                    <div class="space-y-2">
+                        <a href="#translation" class="block text-gray-400 hover:text-white transition">翻译中心</a>
+                        <a href="#ecommerce" class="block text-gray-400 hover:text-white transition">跨境电商</a>
+                        <a href="#team" class="block text-gray-400 hover:text-white transition">学生团队</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">关注我们</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center hover:bg-blue-600 transition">
+                            <i class="fab fa-weibo"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-green-500 flex items-center justify-center hover:bg-green-600 transition">
+                            <i class="fab fa-wechat"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center hover:bg-blue-700 transition">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+   <a href="http://wgyxy.ncu.edu.cn/"  target="_blank">
+         <div class="text-center pt-8 border-t border-white/10">
+                <p class="text-gray-400">© 2025 国潮出海协同平台 | 南昌大学</p>
+            </div>
+ </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
